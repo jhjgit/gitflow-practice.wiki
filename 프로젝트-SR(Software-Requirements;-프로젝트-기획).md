@@ -15,8 +15,8 @@
     - Back - 송현주, 박혜인
     - 수요일 영후님 피드백 받고 자시 정해보기
 
-- [ ]  4. To do list 작성 ( 기능 List Up)
-    - [ ]  구현해야 하는 기능 뿐만 아니라 공부해야 하는 것도 Todo에 포함된다.
+- [X]  4. To do list 작성 ( 기능 List Up)
+    - [X]  구현해야 하는 기능 뿐만 아니라 공부해야 하는 것도 Todo에 포함된다.
 
 - [x]  5. 시스템 아키텍쳐 설계 (페이지 나누기)
     - [S*FU 페이지; Figma](https://www.figma.com/file/p2YtewGGAZRlkpxlL60Z0s/S*FU?node-id=1%3A2)
