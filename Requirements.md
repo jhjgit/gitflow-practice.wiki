@@ -12,9 +12,7 @@
 ### **| 회원가입 페이지 최소 기능**
 
 - [ ]  유효성 검사 (이메일, 비밀번호, etc)
-
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5f0a2532-e8f2-4acf-b211-720766cc561e/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5f0a2532-e8f2-4acf-b211-720766cc561e/Untitled.png)
-
+    ![validationn check](https://github.com/jhjgit/gitflow-practice/blob/master/img/requirements/validation%20check.png)
 - [x]  일반 회원가입
 
 ### **| 로그인 페이지**
