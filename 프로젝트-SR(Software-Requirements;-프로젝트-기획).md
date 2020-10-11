@@ -27,7 +27,7 @@
     - 와이어프레임
     - [S*FU 와이어프레임; wiki](https://github.com/jhjgit/gitflow-practice/wiki/Wireframe)
 
-- []  7. 기능 Flow 작성
+- [x]  7. 기능 Flow 작성
     - 기능 Flow : [예시](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
 
 - [x]  8. 데이터베이스 스키마 작성 ⇒ 아무리 고민하고 보충해도 부족함이 없음!! 이제 됐다!! 가 없음
