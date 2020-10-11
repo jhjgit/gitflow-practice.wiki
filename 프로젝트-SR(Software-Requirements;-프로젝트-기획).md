@@ -39,8 +39,6 @@
 - [x]  8. 데이터베이스 스키마 작성 ⇒ 아무리 고민하고 보충해도 부족함이 없음!! 이제 됐다!! 가 없음
     - [S*FU 스키마; dbdiagram](https://dbdiagram.io/d/5f818a2d3a78976d7b7719ee)
 
-        ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b01e80b8-26dc-4f00-9285-167df466ff81/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b01e80b8-26dc-4f00-9285-167df466ff81/Untitled.png)
-
 - [ ]  9. API 문서 작성
     - [S*FU API; gitbook](https://app.gitbook.com/@safu/spaces)
     - [ ]  어떤 API가 필요할지
