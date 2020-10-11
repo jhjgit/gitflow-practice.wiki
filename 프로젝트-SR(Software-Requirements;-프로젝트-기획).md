@@ -72,6 +72,8 @@
     [[2020.06.13] 더 좋은 커밋 메시지를 남기자](https://helloinyong.tistory.com/277)
 
     - [ ]  branch 규칙
+      - 참고1: https://velog.io/@jinuku/Git-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C
+      - 참고2: https://hyeran-story.tistory.com/99
     - [ ]  PR 관리
     - [ ]  이슈 관리
     - [ ]  코딩 스타일
