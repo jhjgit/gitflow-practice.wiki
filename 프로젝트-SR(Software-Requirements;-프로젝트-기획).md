@@ -27,6 +27,7 @@
 - [x]  6. 컴포넌트 구성
     - [S*FU 컴포넌트; Google presentation](https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p)
     - 와이어프레임
+    - [S*FU 와이어프레임; wiki](https://github.com/jhjgit/gitflow-practice/wiki/Wireframe)
 
 - [ ]  7. 기능 Flow 작성
     - 기능 Flow : [예시](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
