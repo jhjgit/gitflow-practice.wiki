@@ -30,8 +30,8 @@
     - S*FU figma - 페이지 나누기
 
     [Figma](https://www.figma.com/file/p2YtewGGAZRlkpxlL60Z0s/S*FU?node-id=1%3A2)
+   
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c22a4694-9333-4818-8c2d-98d4824cb364/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c22a4694-9333-4818-8c2d-98d4824cb364/Untitled.png)
 
 - [x]  6. 컴포넌트 구성
     - [https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p](https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p)
