@@ -27,9 +27,7 @@
     - [ ]  구현해야 하는 기능 뿐만 아니라 공부해야 하는 것도 Todo에 포함된다.
 
 - [x]  5. 시스템 아키텍쳐 설계 (페이지 나누기)
-    - S*FU figma - 페이지 나누기
-    [S*FU 페이지; Figma](https://www.figma.com/file/p2YtewGGAZRlkpxlL60Z0s/S*FU?node-id=1%3A2)
-   
+    - [S*FU 페이지; Figma](https://www.figma.com/file/p2YtewGGAZRlkpxlL60Z0s/S*FU?node-id=1%3A2)
 
 - [x]  6. 컴포넌트 구성
     - [S*FU 컴포넌트; Google presentation](https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p)
