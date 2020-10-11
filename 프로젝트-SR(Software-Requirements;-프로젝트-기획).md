@@ -28,25 +28,23 @@
 
 - [x]  5. 시스템 아키텍쳐 설계 (페이지 나누기)
     - S*FU figma - 페이지 나누기
-
-    [Figma](https://www.figma.com/file/p2YtewGGAZRlkpxlL60Z0s/S*FU?node-id=1%3A2)
+    [S*FU 페이지; Figma](https://www.figma.com/file/p2YtewGGAZRlkpxlL60Z0s/S*FU?node-id=1%3A2)
    
 
-
 - [x]  6. 컴포넌트 구성
-    - [https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p](https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p)
+    - [S*FU 컴포넌트; Google presentation](https://docs.google.com/presentation/d/1HE14rlFt6FHsmYSr-S6edxnz5bTMUc0usQBy5Pd83OU/edit#slide=id.p)
     - 와이어프레임
 
 - [ ]  7. 기능 Flow 작성
     - 기능 Flow : [예시](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
 
 - [x]  8. 데이터베이스 스키마 작성 ⇒ 아무리 고민하고 보충해도 부족함이 없음!! 이제 됐다!! 가 없음
-    - [https://dbdiagram.io/d/5f818a2d3a78976d7b7719ee](https://dbdiagram.io/d/5f818a2d3a78976d7b7719ee)
+    - [S*FU 스키마; dbdiagram](https://dbdiagram.io/d/5f818a2d3a78976d7b7719ee)
 
         ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b01e80b8-26dc-4f00-9285-167df466ff81/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b01e80b8-26dc-4f00-9285-167df466ff81/Untitled.png)
 
 - [ ]  9. API 문서 작성
-    - [https://app.gitbook.com/@safu/spaces](https://app.gitbook.com/@safu/spaces)
+    - [S*FU API; gitbook](https://app.gitbook.com/@safu/spaces)
     - [ ]  어떤 API가 필요할지
     - [ ]  해당 API가 어떤 입력, 출력이 필요할지,
     - [ ]  엔드포인트 이름(형식)은 어떤 규칙을 만들지
