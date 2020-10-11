@@ -27,18 +27,18 @@
     - 와이어프레임
     - [S*FU 와이어프레임; wiki](https://github.com/jhjgit/gitflow-practice/wiki/Wireframe)
 
-- [ ]  7. 기능 Flow 작성
+- []  7. 기능 Flow 작성
     - 기능 Flow : [예시](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
 
 - [x]  8. 데이터베이스 스키마 작성 ⇒ 아무리 고민하고 보충해도 부족함이 없음!! 이제 됐다!! 가 없음
     - [S*FU 스키마; dbdiagram](https://dbdiagram.io/d/5f818a2d3a78976d7b7719ee)
 
-- [ ]  9. API 문서 작성
+- [x]  9. API 문서 작성
     - [S*FU API; gitbook](https://app.gitbook.com/@safu/spaces)
-    - [ ]  어떤 API가 필요할지
-    - [ ]  해당 API가 어떤 입력, 출력이 필요할지,
-    - [ ]  엔드포인트 이름(형식)은 어떤 규칙을 만들지
-    - [ ]  client와 server가 같은 문서를 보고 하는게 중요하다. ex) camelcase, 대문자/소문자 등과 같은 사소한 문제에서 오는 스트레스가 적지 않음
+    - [x]  어떤 API가 필요할지
+    - [x]  해당 API가 어떤 입력, 출력이 필요할지,
+    - [x]  엔드포인트 이름(형식)은 어떤 규칙을 만들지 - DB 테이블에서 가져오는 정보는 DB 테이블 이름을 endpoint에 넣기로 함. 
+    - [x]  client와 server가 같은 문서를 보고 하는게 중요하다. ex) camelcase, 대문자/소문자 등과 같은 사소한 문제에서 오는 스트레스가 적지 않음
 
     > 팀원과 상의해서 기획 시에 어떤 API가 필요할지 논의해주세요
     해당 API가 어떤 입력, 출력이 필요할지 팀원 모두와 상의하면서 API docs로 정리해주세요.
