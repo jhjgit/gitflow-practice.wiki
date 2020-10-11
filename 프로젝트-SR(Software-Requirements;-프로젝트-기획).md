@@ -12,11 +12,8 @@
 
 - [ ]  2. 프로젝트 아이디어 기획
     - [ ]  프로젝트에 필수 구현 사항이 다 들어갈 수 있는지 확인
-        - 필수 구현 사항
     - [x]  bare minimum, advanced 순서로 프로젝트에 구현하고자 하는 기능 적기
-        - Bare minimum
-        - Advanced
-        - Nightmare
+        - [Requirements 들 정리; wiki](https://github.com/jhjgit/gitflow-practice/wiki/Requirements)
 
 - [x]  3. 팀원 포지션 분배 및 role 설정
     - Front - 문상현, 정현정
